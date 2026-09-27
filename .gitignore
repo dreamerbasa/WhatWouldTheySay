@@ -8,3 +8,6 @@ dist-ssr/
 .DS_Store
 poetry-cam/outputs/
 poetry-cam/test-images/
+
+# /brag intermediate files (frames, scripts, stems)
+brag-output/work/
